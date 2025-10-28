@@ -1,0 +1,28 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: orange;
+  width: 100vw;
+  height: 100vh;
+}
+.button {
+  background-color: pink;
+  font-size: 2rem;
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  border: 1px solid orange;
+  color: orange;
+  padding: 20px;
+}
+.button:hover {
+  background-color: orange;
+  color: yellow;
+  border: 1px solid yellow;
+}
+.text {
+  font-size: 2rem;
+}
